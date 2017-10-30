@@ -76,4 +76,3 @@ This methods returns a String that contains a list of the users connected.
 ```
 </details>
 This method shuts down the server.
-
