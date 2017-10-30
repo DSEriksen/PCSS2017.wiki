@@ -15,7 +15,7 @@ The program is written in Java within the Eclipse IDE.
 
 ---
 
-Contributors:  
+### Contributors  
 David Sebastian Eriksen (deriks16@student.aau.dk)  
 Jeppe Køhlert (email)  
 Miicha Valimaa (mvalim16@student.aau.dk)  
