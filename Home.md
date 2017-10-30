@@ -1,5 +1,5 @@
 # Welcome to Group 303's PCSS Miniproject.
-This repository contains the source code and information of our program.
+This wiki contains information about our project and explanation of the classes and methods.
 
 
 ### Introduction
