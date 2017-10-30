@@ -6,6 +6,18 @@ private int port;
 private ServerSocket serverSocket;
 ```
 
+### Constructor
+
+
+```Java
+	Server(int _port) throws Exception {
+		this.port = _port;
+		listOfClients = new LinkedList<Client>();
+		initialise();
+	}
+```
+The constructor requires one parameter when called; a port.
+
 ### Methods
 
 <details>
