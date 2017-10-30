@@ -6,5 +6,5 @@
 
 **[Methods](https://github.com/DSEriksen/PCSS2017/wiki/Methods)**
 * [Server](https://github.com/DSEriksen/PCSS2017/wiki/Server-Methods)  
-* [Client](https://github.com/DSEriksen/PCSS2017/wiki/Client-Methods)
+* [SeverClient](https://github.com/DSEriksen/PCSS2017/wiki/Client-Methods)
 
