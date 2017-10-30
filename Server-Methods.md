@@ -1,1 +1,79 @@
-bob
+//im still unsure if these sections should contain full code
+### Attributes
+
+```Java  
+private int port;
+private ServerSocket serverSocket;
+```
+
+### Methods
+
+<details>
+<summary>Initialize()</summary>  
+
+```Java  
+	private void initialise() throws Exception {
+		serverSocket = new ServerSocket(port);
+		System.out.println("Server started on port " + port);
+		//socket.close();
+	}
+```  
+</details>  
+This method initializes the server into a socket and a port, and prints out what port it has been set up on.
+
+
+
+<details>
+<summary>run()</summary>  
+
+```Java  
+	public void run() throws Exception {
+		boolean shouldContinue = true;
+		
+		
+		while(shouldContinue) {
+			Client newUser = new Client(serverSocket.accept(), this);
+			listOfClients.add(newUser);
+			
+			getUserList();
+
+			Thread userThread = new Thread(newUser);
+			userThread.start();
+		}
+
+		serverSocket.close();
+	}
+}
+```  
+</details>  
+This method "runs" the server. It sets up a new instance of a client every time a new client connects, and runs it within a thread.
+
+
+<details>
+<summary>getUserList()</summary>  
+
+```Java  
+	public String getUserList() {
+		String list = null;
+		for(int i = 0; i < listOfClients.size(); i++) {
+			System.out.println(listOfClients.get(i).getName());
+			list += listOfClients.get(i).getName();
+			list += "\n";
+		}
+		return list;
+	}
+```  
+</details>  
+This methods returns a String that contains a list of the users connected.
+
+<details>
+<summary>shutdown()</summary>
+
+```Java  
+	public void shutDown() {
+		// shutdown
+	}
+```
+</details>
+This method shuts down the server.
+
