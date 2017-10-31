@@ -9,10 +9,10 @@ The program consists of two runnables - a "server" and "client". Both of these h
 
 -----
 ### UML diagrams
+![Client class diagram](https://imgur.com/ybsqiBt.jpg)
+![Server class diagram](https://imgur.com/0Na1wMx.jpg)
 
-UML diagrams can be viewed here.
 
 ---
 ### Sequence diagrams 
-
-Sequence diagrams can be viewed here
+![Sequence diagram](https://imgur.com/y2VYXH3.jpg)
