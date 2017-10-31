@@ -1,8 +1,8 @@
 **[Home](https://github.com/DSEriksen/PCSS2017/wiki/Home)**  
 
 **[Classes](https://github.com/DSEriksen/PCSS2017/wiki/Classes)**  
-* [Server](https://github.com/DSEriksen/PCSS2017/wiki/Client)
-* [Client](https://github.com/DSEriksen/PCSS2017/wiki/Server)
+* [Server](https://github.com/DSEriksen/PCSS2017/wiki/Server_)
+* [Client](https://github.com/DSEriksen/PCSS2017/wiki/Client_)
 
 **[Methods](https://github.com/DSEriksen/PCSS2017/wiki/Methods)**  
 Server
