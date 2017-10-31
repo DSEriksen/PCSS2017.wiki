@@ -3,8 +3,8 @@ Information about the classes can be viewed on this page.
 
 The program consists of two runnables - a "server" and "client". Both of these have two classes.
 
-[Server](https://github.com/DSEriksen/PCSS2017/wiki/Server)  
-[Client](https://github.com/DSEriksen/PCSS2017/wiki/Client)  
+[Server](https://github.com/DSEriksen/PCSS2017/wiki/Server_)  
+[Client](https://github.com/DSEriksen/PCSS2017/wiki/Client_)  
 
 
 -----
