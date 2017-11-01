@@ -111,13 +111,20 @@ This method returns the private username in a string.
 			if(msg.equals("/exit") || msg.equals("/close")){
 				done = true;
 			}
-			out.println(msg);
+		//	System.out.println(msg.length() + " Characters");
+			if(msg.length() < 25) {
+				out.println(msg);
+				
+			}
+			else if(msg.length() > 25) {
+				System.out.println("Message too long");
+			}
 			readServer();
 		}
 	}
 ```
 </details>
-WIP
+This method handles the messages from the user. If certain input is given the chat should be left or the program stopped. If the client writes a message it is checked to make sure that it is not too long. If it is not too long the variable msg, representing the message that should be sent from the user, is set to the input.
 
 <details>
 <summary>readServer()</summary>
@@ -130,7 +137,7 @@ WIP
 	}
 ```
 </details>
-WIP
+this method handles the messages coming in from the server. it saves the message in the "fromServer" - variable and then prints "servers says " and then the message.
 
 <details>
 <summary>tellServer()</summary>
@@ -143,4 +150,4 @@ WIP
 	}
 ```
 </details>
-WIP
+This method prints out the message that has been sent to the server from the client.
