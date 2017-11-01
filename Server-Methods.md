@@ -81,14 +81,7 @@ This methods returns a String that contains a list of the users connected.
 <details>
 
 <summary>getListOfClients()<summary>
-	public String getUserList() {
-		StringBuffer list = new StringBuffer();
-		for(int i = 0; i < listOfClients.size(); i++) {
-			System.out.println(i + " " + listOfClients.get(i).getUsername());
-			list.append(i + " " + listOfClients.get(i).getUsername()).append(" ");
-		}
-		return list.toString();
-	}
+
 </details>
 This method takes the list of clients and turns it into a string and returns it so it can be used to select what user to chat with.
 
