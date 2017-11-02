@@ -1,5 +1,7 @@
 **[Home](https://github.com/DSEriksen/PCSS2017/wiki/Home)**  
 
+**[Network Protocol](https://github.com/DSEriksen/PCSS2017/wiki/Network-Protocal)**
+
 **[Classes](https://github.com/DSEriksen/PCSS2017/wiki/Classes)**  
 * [Server](https://github.com/DSEriksen/PCSS2017/wiki/Server_)
 * [Client](https://github.com/DSEriksen/PCSS2017/wiki/Client_)
