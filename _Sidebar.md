@@ -9,7 +9,7 @@
 **[Methods](https://github.com/DSEriksen/PCSS2017/wiki/Methods)**  
 Server
 * [Server](https://github.com/DSEriksen/PCSS2017/wiki/Server-Methods)  
-* [SeverClient](https://github.com/DSEriksen/PCSS2017/wiki/ServerClient-Methods)
+* [ServerClient](https://github.com/DSEriksen/PCSS2017/wiki/ServerClient-Methods)
 
 
 Client  
