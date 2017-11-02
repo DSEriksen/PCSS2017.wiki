@@ -17,6 +17,10 @@ The program does not support connecting on a shared Wifi-connection (such as ins
 
 ---
 
+### [Network Protocol](https://github.com/DSEriksen/PCSS2017/wiki/Network-Protocal)
+
+---
+
 ### [Classes](https://github.com/DSEriksen/PCSS2017/wiki/Classes)
 ---
 
