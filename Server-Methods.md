@@ -62,7 +62,7 @@ This method "runs" the server. It sets up a new instance of a client every time 
 
 
 <details>
-<summary>getUserList()</summary>  
+<summary>String getUserList()</summary>  
 
 ```Java  
 	public String getUserList() {
@@ -80,7 +80,7 @@ This methods returns a String that contains a list of the users connected.
 
 <details>
 
-<summary>getListOfClients()<summary>
+<summary>LinkedList getListOfClients()<summary>
 
 </details>
 This method takes the list of clients and turns it into a string and returns it so it can be used to select what user to chat with.
@@ -95,3 +95,14 @@ This method takes the list of clients and turns it into a string and returns it 
 ```
 </details>
 This method shuts down the server.  
+
+<details>
+<summary>LinkedList getUsers()</summary)
+
+```Java  
+	public LinkedList<ServerClient> getUsers() {
+		return listOfClients;
+	}  
+``` 
+</details>  
+This method returns the list of available clients in the lobby.
