@@ -98,7 +98,7 @@ public void sendMsgChat()(String msg) {
 this method is responsible for sending messages from one client to another.
 
 <details>
-<summary>recieveMsg()</summary>
+<summary>String recieveMsg()</summary>
 
 ```java
 public String recieveMsg() throws Exception{
@@ -167,7 +167,7 @@ This method lets a client choose which user they want to chat with from a client
 
 <details>
 
-<summary>getUsername()</summary>
+<summary>String getUsername()</summary>
 
 ```java
 public String getUsername() {
@@ -180,7 +180,6 @@ public String getUsername() {
 This method returns the username.
 
 <details>
-
 <summary>setUsername()</summary>
 
 ```java
@@ -193,7 +192,7 @@ This method returns the username.
 This method sets the username so that it can be used.
 
 <details>
-<summary>checkUsername()</summary>
+<summary>boolean checkUsername()</summary>
 
 ```java
 public boolean checkUsername(String _username){
