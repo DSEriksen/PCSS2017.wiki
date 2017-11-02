@@ -29,10 +29,10 @@ The program does not support connecting on a shared Wifi-connection (such as ins
 ---
 
 ### Contributors  
-David Sebastian Eriksen | DSEriksen(deriks16@student.aau.dk)  
-Jeppe Køhlert | elpresidentenuevo           (jkahle16@student.aau.dk)  
-Miicha Valimaa | miival   (mvalim16@student.aau.dk)  
-Mikkel Brogaard Vittrup | MikkelBV (mvittr14@student.aau.dk)  
-Simon Koed Pedersen | ??   (skpe16@student.aau.dk)  
-Sofia Villar | LadyPrim          (svill17@student.aau.dk)  
+**DSEriksen** |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;David Sebastian eriksen (deriks16@student.aau.dk)  
+**elpresidentenuevo** | Jeppe Køhlert (jkahle16@student.aau.dk)  
+**miival** |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Miicha Valimaa (mvalim16@student.aau.dk)  
+**MikkelBV** |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mikkel Brogaard Vittrup (mvittr14@student.aau.dk)  
+**SimonKoed** |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Simon Koed Pedersen (skpe16@student.aau.dk)  
+**LadyPrim** |&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sofia Villar (svill17@student.aau.dk)  
 
