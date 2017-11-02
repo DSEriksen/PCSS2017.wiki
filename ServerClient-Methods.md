@@ -228,6 +228,17 @@ public boolean checkUsername(String _username){
 This method is responsible for making sure that the username is okay but checking which characters are in teh username and either accepting it or denying it.
 
 <details>
+<summary>sendRequest()</summary>
+
+```Java
+	public void sendRequest(ServerClient sender) {
+		request = true;
+		this.cUser = sender;
+	}
+```
+</details>
+
+<details>
 <summary>String getUsername()</summary>
 
 ```Java
