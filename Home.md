@@ -29,10 +29,10 @@ The program does not support connecting on a shared Wifi-connection (such as ins
 ---
 
 ### Contributors  
-David Sebastian Eriksen (deriks16@student.aau.dk)  
-Jeppe Køhlert           (jkahle16@student.aau.dk)  
-Miicha Valimaa          (mvalim16@student.aau.dk)  
-Mikkel Brogaard Vittrup (mvittr14@student.aau.dk)  
-Simon Kofoed Pedersen   (skpe16@student.aau.dk)  
-Sofia Villar            (svill17@student.aau.dk)  
+David Sebastian Eriksen | DSEriksen(deriks16@student.aau.dk)  
+Jeppe Køhlert | elpresidentenuevo           (jkahle16@student.aau.dk)  
+Miicha Valimaa | miival   (mvalim16@student.aau.dk)  
+Mikkel Brogaard Vittrup | MikkelBV (mvittr14@student.aau.dk)  
+Simon Koed Pedersen | ??   (skpe16@student.aau.dk)  
+Sofia Villar | LadyPrim          (svill17@student.aau.dk)  
 
