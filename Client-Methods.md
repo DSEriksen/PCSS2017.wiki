@@ -25,45 +25,13 @@
 			stdIn = new BufferedReader(new InputStreamReader(System.in));
 			//messaging method
 			communicate();
-		}catch(Exception e){
-			//todo handle exception
-		}
+		}catch(Exception e){}
 	}
 ```
 
 
 
 ### Methods
-<details>
-<summary>setUsername</summary>
-
-```Java
-	public void setUsername(String _username){
-		
-		//check length
-		if (_username.length() < 5 || _username.length() > 20){
-			handleInvalidUsername(_username);
-		}
-		
-		//special character check
-		else if (validateUsername(_username)){
-			username = _username;
-		}
-	}
-```
-</details>
-This method takes one argument; a username. In the process, it checks the length of the username and if it contains any "illegal" characters.
-
-<details>
-<summary>handleInvalidUsername</summary>
-
-```Java
-	public void handleInvalidUsername(String _username){
-		System.out.println(_username + " is not a valid username. Username must be between 5 and 20 characters.");
-	}
-```
-</details>
-This method takes one argument; a username. It handles the event that the username is outside the boundary length in setUsername().
 
 <details>
 <summary>boolean validateUsername</summary>
@@ -133,7 +101,15 @@ This method handles the messages from the user. If certain input is given the ch
 	public void readServer() throws IOException{
 		String fromServer;
 		fromServer = in.readLine();
+		if(fromServer.contains("Now chatting with")) {
+			partnerConnected = true;
+		}
+	if(partnerConnected == true) {
+		System.out.println("Partner says: " +fromServer);
+	}
+	else{
 		System.out.println("Server says: " + fromServer);
+	}
 	}
 ```
 </details>
