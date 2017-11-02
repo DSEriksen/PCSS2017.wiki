@@ -22,15 +22,7 @@ The constructor requires two parameters when called; a socket and a server insta
 
 ### Methods
 
-<details>
-<summary>String geUsername()</summary>
-```Java
-	public String getUsername() {
-		return username;
-	}
-```
-</details>
-This method returns a private String (username) when called.
+
 
 <details>
 <summary>run()</summary>
@@ -83,7 +75,7 @@ public void run(){
 This methods runs the process setting up the client connection. It monitors and controls the input from the client, and responds accordingly.
 
 <details>
-<summary>sendMsg()<summary>
+<summary>sendMsg()</summary>
 
 ```Java
 	public void sendMsg (String msg) {
@@ -94,7 +86,7 @@ This methods runs the process setting up the client connection. It monitors and 
 This method is responsible for sending messages to clients from the server.
 
 <details>
-<summary>sendMsgChat<summary>
+<summary>sendMsgChat</summary>
 
 ```Java
 public void sendMsgChat()(String msg) {
@@ -106,7 +98,7 @@ public void sendMsgChat()(String msg) {
 this method is responsible for sending messages from one client to another.
 
 <details>
-<summary>recieveMsg()<summary>
+<summary>recieveMsg()</summary>
 
 ```java
 public String recieveMsg() throws Exception{
@@ -129,8 +121,35 @@ public String recieveMsg() throws Exception{
 This method is responsible for recieveing messages from the clients to the server.
 
 <details>
+<summary>goToLobby()</summary>
 
-<summary>selectUser()<summary>
+```Java
+	public void goToLobby()throws Exception{
+		outputServer.println("Would you like to join the lobby or select a user to chat with? (join/select)");
+		boolean choiceMade = false;
+		
+		// var for storing input
+		String choice;
+		
+		while(!choiceMade && !request){
+			choice = recieveMsg();
+			
+			if(choice.equals("select")) {
+				outputServer.println(server.getUserList() + " please select a user to chat with");
+				sUser = Integer.parseInt(recieveMsg());
+				selectUser(sUser);
+				choiceMade = true;
+			} else {
+				outputServer.println(server.getUserList() + " please select a user to chat with. ENTER to refresh or 'select' to pick someone");
+			}
+		}
+	}
+```
+</details>
+This method puts the client into the lobby and awaits input.
+
+<details>
+<summary>selectUser()</summary>
 
 ```java
 public void selectUser(int sUser) throws Exception{
@@ -148,7 +167,7 @@ This method lets a client choose which user they want to chat with from a client
 
 <details>
 
-<summary>getUsername()<summary>
+<summary>getUsername()</summary>
 
 ```java
 public String getUsername() {
@@ -162,7 +181,7 @@ This method returns the username.
 
 <details>
 
-<summary>setUsername()<summary>
+<summary>setUsername()</summary>
 
 ```java
 	public void setUsername(String _username) {
@@ -174,8 +193,7 @@ This method returns the username.
 This method sets the username so that it can be used.
 
 <details>
-
-<summary>checkUsername()<summary>
+<summary>checkUsername()</summary>
 
 ```java
 public boolean checkUsername(String _username){
@@ -209,3 +227,14 @@ public boolean checkUsername(String _username){
 
 </details>
 This method is responsible for making sure that the username is okay but checking which characters are in teh username and either accepting it or denying it.
+
+<details>
+<summary>String getUsername()</summary>
+
+```Java
+	public String getUsername() {
+		return username;
+	}
+```
+</details>
+This method returns a private String (username) when called.
