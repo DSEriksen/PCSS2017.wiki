@@ -4,6 +4,7 @@
 ```Java  
 private int port;
 private ServerSocket serverSocket;
+private LinkedList<ServerClient> listOfClients;
 ```
 
 ### Constructor
@@ -41,10 +42,9 @@ This method initializes the server into a socket and a port, and prints out what
 ```Java  
 	public void run() throws Exception {
 		boolean shouldContinue = true;
-		
-		
+
 		while(shouldContinue) {
-			Client newUser = new Client(serverSocket.accept(), this);
+			ServerClient newUser = new ServerClient(serverSocket.accept(), this);
 			listOfClients.add(newUser);
 			
 			getUserList();
@@ -52,10 +52,8 @@ This method initializes the server into a socket and a port, and prints out what
 			Thread userThread = new Thread(newUser);
 			userThread.start();
 		}
-
 		serverSocket.close();
 	}
-}
 ```  
 </details>  
 This method "runs" the server. It sets up a new instance of a client every time a new client connects, and runs it within a thread.
@@ -66,22 +64,25 @@ This method "runs" the server. It sets up a new instance of a client every time 
 
 ```Java  
 	public String getUserList() {
-		String list = null;
+		StringBuffer list = new StringBuffer();
 		for(int i = 0; i < listOfClients.size(); i++) {
-			System.out.println(listOfClients.get(i).getName());
-			list += listOfClients.get(i).getName();
-			list += "\n";
+			System.out.println(i + " " + listOfClients.get(i).getUsername());
+			list.append("["+i+"]" + ": " + listOfClients.get(i).getUsername()+",").append(" ");
 		}
-		return list;
+		return list.toString();
 	}
 ```  
 </details>  
 This methods returns a String that contains a list of the users connected.
 
 <details>
+<summary>LinkedList getListOfClients()</summary>
 
-<summary>LinkedList getListOfClients()<summary>
-
+```Java
+	public LinkedList<ServerClient> getlistOfClients() {
+		return listOfClients;
+	}
+```
 </details>
 This method takes the list of clients and turns it into a string and returns it so it can be used to select what user to chat with.
 
