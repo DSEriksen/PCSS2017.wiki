@@ -8,6 +8,7 @@
 	private PrintWriter out = null;
 	private BufferedReader in = null;
 	private BufferedReader stdIn = null;
+	private boolean partnerConnected = false;
 ```
 
 ### Constructor
@@ -34,30 +35,6 @@
 ### Methods
 
 <details>
-<summary>boolean validateUsername</summary>
-
-```Java
-	public boolean validateUsername(String _username){
-		//array of characters that are not allowed to be in username
-		char specChar[] = {'!', '#', '%', '&', '/', '(', ')', '-', ' ', '^', '*', '.', ',', '@', '$', '{', '}', '[', ']'};
-		//char userToChar[] = _username.toCharArray();
-		
-		//goes through the username and the special characters array, and checks for similarities
-		for (int i = 0; i < _username.length(); i++){
-			for (int j = 0; j < specChar.length; j++){
-				if (_username.charAt(i) == specChar[j]){
-					System.out.println("Username contains '" + specChar[j] + "' which is an illegal character.");
-					return false;
-				}
-			}
-		}	
-		return true;
-	}
-```
-</details>
-This method takes one argument; a username. The method checks if the passed username contains any "illegal" characters, that potentially could cause problems cross-platform. If returns either a false or true value, given what conditions are met.
-
-<details>
 <summary>String getUsername()</summary>
 
 ```Java
@@ -74,6 +51,19 @@ This method returns the private username in a string.
 		readServer();
 		String msg;
 		boolean done = false;
+		
+		(new Thread() {
+			public void run() {
+				while(true) {
+					try {
+						readServer();
+					} catch (IOException e) {
+						break;					
+					}
+				}
+			}
+		}).start();
+		
 		while(!done){
 			msg = stdIn.readLine();
 			if(msg.equals("/exit") || msg.equals("/close")){
@@ -87,12 +77,13 @@ This method returns the private username in a string.
 			else if(msg.length() > 25) {
 				System.out.println("Message too long");
 			}
-			readServer();
+		
 		}
 	}
 ```
 </details>
-This method handles the messages from the user. If certain input is given the chat should be left or the program stopped. If the client writes a message it is checked to make sure that it is not too long. If it is not too long the variable msg, representing the message that should be sent from the user, is set to the input.
+This method handles the messages from the user. If certain input is given the chat should be left or the program stopped. If the client writes a message it is checked to make sure that it is not too long. If it is not too long the variable msg, representing the message that should be sent from the user, is set to the input.  
+This method also creates readServer() in a thread, so that messages from the server, and other clients, are sent continously.
 
 <details>
 <summary>readServer()</summary>
@@ -113,7 +104,7 @@ This method handles the messages from the user. If certain input is given the ch
 	}
 ```
 </details>
-this method handles the messages coming in from the server. it saves the message in the "fromServer" - variable and then prints "servers says " and then the message.
+This method handles the messages coming in from the server. It saves the message in the "fromServer" - variable and then prints "servers says " and then the message.
 
 <details>
 <summary>tellServer()</summary>
