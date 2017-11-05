@@ -37,7 +37,7 @@ The constructor requires one parameter when called; a port.
 	}
 ```
 </details>
-Main methods
+Main method
 
 <details>
 <summary>Initialize()</summary>  
