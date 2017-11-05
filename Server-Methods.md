@@ -22,6 +22,24 @@ The constructor requires one parameter when called; a port.
 ### Methods
 
 <details>
+<summary>Main()</summary>
+
+```Java
+	public static void main(String[] args) {
+		int port = 3000;
+		
+		try {
+			
+			Server server = new Server(port);
+			server.run();
+		
+		} catch (Exception e) { System.out.println(e); }
+	}
+```
+</details>
+Main methods
+
+<details>
 <summary>Initialize()</summary>  
 
 ```Java  
