@@ -3,15 +3,21 @@ This wiki contains information about our project and explanation of the classes 
 
 
 ### Introduction
-The program is a client --> Server --> Client communication service. Multiple clients are able to connect to a server and connect to another user and start chatting. The system is limited to 1-on-1 communication, but can handle several chats at the same time.  The program is written in Java within the Eclipse IDE. 
+The program is a client --> Server --> Client communication service. Multiple clients are able to connect to a server and connect to another user and start chatting. The system facilitates chats between two people and can hold an unlimited number of chat connections.  The program is written in Java with the standard java.net library using Eclipse.
 
-
-Because it was not possible to find a ticketing system for GitHub, we have used our own system, and when looking at the amount of commits it can be seen that has been an even distribution of efforts between the team members.
 
 ### Download instructions
 
 The latest version of the program can be downloaded in the "release" sections. Since Eclipse does not support compiling into an executable, you will need to own a java-compatible IDE and import the project.  
-The best way to run the program is first-of-all running the server in the IDE, and then using the commandline on your OS to run the client. You are able to run multiple clients at once, provided you each client in a new commandline.
+
+The latest compiled class files can be found in the /bin folder. The program can be run from the command line with the following commands (from the bin directory in both client and server):
+
+java pcss_client.Main
+java pcss_server.Server
+
+This release only supports connecting to a server on your own machine, but you can hardcode the IP adress in pcss_client.Client line 10.
+
+You can run multiple clients by launching several command line windows and running the same java command.
 
 The program does not support connecting on a shared Wifi-connection (such as institution and public networks) but should run fine on local machines and private Wifi networks.
 
